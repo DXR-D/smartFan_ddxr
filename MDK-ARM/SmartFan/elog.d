@@ -1,0 +1,9 @@
+smartfan\elog.o: ..\source\easylogger\src\elog.c
+smartfan\elog.o: ../source/easylogger/inc/elog.h
+smartfan\elog.o: ../source/easylogger/inc/elog_cfg.h
+smartfan\elog.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+smartfan\elog.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+smartfan\elog.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+smartfan\elog.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+smartfan\elog.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\stdarg.h
+smartfan\elog.o: d:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
